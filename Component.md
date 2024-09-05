@@ -1,3 +1,4 @@
+```
 /
 ├── 📁/server
 │   ├── 📄README.md                      # Notice_Board README.md 파일
@@ -45,3 +46,4 @@
 │        └── 📄☆ index.js               # 분기 파일
 │   
 └.gitignore                              # node_modules, env 등 포함되지 않게 설정요망
+```
